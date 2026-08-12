@@ -17,3 +17,14 @@ __pycache__/
 # Operating System
 .DS_Store
 Thumbs.db
+
+# Raw datasets
+data/raw/
+
+# Processed data
+data/processed/
+
+# Python distribution files
+*.egg-info/
+build/
+dist/
